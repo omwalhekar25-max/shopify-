@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silk Scroll Animation</title>
+  <link rel="stylesheet" href="plain-styles.css">
+</head>
+<body>
+
+  <!-- Minimal Loader -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="spinner"></div>
+      <p id="loader-text">Loading 0%</p>
+    </div>
+  </div>
+
+  <!-- Fullscreen Canvas -->
+  <div class="canvas-wrapper">
+    <canvas id="silk-canvas"></canvas>
+  </div>
+
+  <!-- Scroll Spacer to trigger native scrolling -->
+  <div class="scroll-spacer"></div>
+
+  <script src="plain-script.js"></script>
+</body>
+</html>
