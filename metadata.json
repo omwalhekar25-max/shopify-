@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia General Store",
+  "description": "A luxury curated general store featuring editorial scroll animations, sticky PDP spotlights, live order tracking, and custom brand story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,155 @@
+import { OrderTrackInfo } from '../types';
+
+export const MOCK_ORDERS: Record<string, OrderTrackInfo> = {
+  'AUR-89210': {
+    orderId: 'AUR-89210',
+    email: 'alex.rivera@example.com',
+    customerName: 'Alex Rivera',
+    status: 'In Transit',
+    carrier: 'DHL Express Global',
+    trackingNumber: 'DHL-9812401859',
+    estimatedDelivery: 'Thursday, July 30, 2026',
+    shippingAddress: '742 Evergreen Terrace, San Francisco, CA 94107, United States',
+    steps: [
+      {
+        status: 'Order Placed & Confirmed',
+        location: 'Aurelia Curated Fulfillment Center (Kyoto Depot)',
+        timestamp: 'July 24, 2026 at 09:15 AM',
+        completed: true,
+      },
+      {
+        status: 'Quality Inspected & Hand Packed',
+        location: 'Aurelia Studio, Kyoto, Japan',
+        timestamp: 'July 25, 2026 at 02:40 PM',
+        completed: true,
+      },
+      {
+        status: 'Export Customs Cleared & Departure',
+        location: 'Kansai International Airport (KIX)',
+        timestamp: 'July 26, 2026 at 04:10 AM',
+        completed: true,
+      },
+      {
+        status: 'Arrived at Regional Distribution Hub',
+        location: 'Oakland Logistics Gateway, California',
+        timestamp: 'July 26, 2026 at 08:30 AM',
+        completed: true,
+        current: true,
+      },
+      {
+        status: 'Out for Courier Delivery',
+        location: 'San Francisco Metro Station',
+        timestamp: 'Scheduled for July 29, 2026',
+        completed: false,
+      },
+      {
+        status: 'Delivered to Doorstep',
+        location: 'Destination Address',
+        timestamp: 'Estimated July 30, 2026',
+        completed: false,
+      },
+    ],
+    items: [
+      {
+        productTitle: 'Solid Brass & Stoneware Pour-Over Kettle',
+        variantName: 'Raw Brass & Olive Wood',
+        quantity: 1,
+        price: 128,
+        image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&q=80&w=400',
+      },
+      {
+        productTitle: 'Cold-Pressed Hinoki Wood & Cypress Bath Elixir',
+        variantName: 'Hinoki & Yuzu Peel',
+        quantity: 1,
+        price: 64,
+        image: 'https://images.unsplash.com/photo-1608248597261-e4d990f11467?auto=format&fit=crop&q=80&w=400',
+      },
+    ],
+  },
+  'AUR-74019': {
+    orderId: 'AUR-74019',
+    email: 'sarah.jenkins@example.com',
+    customerName: 'Sarah Jenkins',
+    status: 'Out for Delivery',
+    carrier: 'FedEx Priority',
+    trackingNumber: 'FDX-7718293011',
+    estimatedDelivery: 'Today, July 26, 2026 by 5:00 PM',
+    shippingAddress: '1204 Mercer St, Apt 4B, New York, NY 10012, United States',
+    steps: [
+      {
+        status: 'Order Placed',
+        location: 'Aurelia Store',
+        timestamp: 'July 22, 2026 at 11:00 AM',
+        completed: true,
+      },
+      {
+        status: 'Dispatched from Hub',
+        location: 'Newark Express Depot',
+        timestamp: 'July 24, 2026 at 06:00 PM',
+        completed: true,
+      },
+      {
+        status: 'Out for Delivery',
+        location: 'Manhattan South Vehicle #12',
+        timestamp: 'July 26, 2026 at 07:45 AM',
+        completed: true,
+        current: true,
+      },
+      {
+        status: 'Delivered',
+        location: 'Recipient Address',
+        timestamp: 'Pending Delivery',
+        completed: false,
+      },
+    ],
+    items: [
+      {
+        productTitle: 'Waxed Canvas & Italian Leather Weekender',
+        variantName: 'Olive Green & Cognac Leather',
+        quantity: 1,
+        price: 245,
+        image: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&q=80&w=400',
+      },
+    ],
+  },
+  'AUR-90112': {
+    orderId: 'AUR-90112',
+    email: 'michael.chen@example.com',
+    customerName: 'Michael Chen',
+    status: 'Delivered',
+    carrier: 'UPS Worldwide Saver',
+    trackingNumber: '1Z9999999999999999',
+    estimatedDelivery: 'Delivered on July 20, 2026',
+    shippingAddress: '450 University Ave, Palo Alto, CA 94301, United States',
+    steps: [
+      {
+        status: 'Order Confirmed',
+        location: 'Aurelia Fulfillment',
+        timestamp: 'July 16, 2026',
+        completed: true,
+      },
+      {
+        status: 'In Transit',
+        location: 'Palo Alto Facility',
+        timestamp: 'July 19, 2026',
+        completed: true,
+      },
+      {
+        status: 'Delivered - Signed by M. CHEN',
+        location: 'Front Porch / Parcel Locker',
+        timestamp: 'July 20, 2026 at 01:12 PM',
+        completed: true,
+        current: true,
+      },
+    ],
+    items: [
+      {
+        productTitle: 'Solid American Walnut Ergonomic Desk Riser',
+        variantName: 'Natural American Walnut',
+        quantity: 1,
+        price: 185,
+        image: 'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&q=80&w=400',
+      },
+    ],
+  },
+};
